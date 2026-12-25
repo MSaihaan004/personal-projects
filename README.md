@@ -1,16 +1,27 @@
 # Personal Projects
 
-This repository contains my personal programming projects.
+My central repository for programming, development, and experimentation.
 
-## Technologies
+## Technologies & Areas
 
 - C
 - C++
 - Python
-- JavaScript
-- HTML
-- CSS
+- Web Development
+- Artificial Intelligence & Machine Learning
+- Data Structures and Algorithms
 
-## Projects
+## Repository Structure
 
-More projects coming soon!
+| Directory | Purpose |
+|---|---|
+| C | C programming projects |
+| C++ | C++ programming projects |
+| Python | Python applications |
+| Web Development | HTML, CSS, JavaScript |
+| AI-ML | AI and machine learning |
+| DSA | Data structures and algorithms |
+
+## Author
+
+Personal programming workspace.
