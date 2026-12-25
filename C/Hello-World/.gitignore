@@ -1,0 +1,15 @@
+
+# Compiled executables
+hello
+*.o
+*.out
+
+# Debugging files
+*.dSYM/
+
+# IDE and editor files
+*.swp
+*~
+
+# Temporary files
+*.tmp
