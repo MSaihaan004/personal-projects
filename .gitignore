@@ -1,0 +1,17 @@
+# Compiled files
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.swp
+*~
